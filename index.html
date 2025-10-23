@@ -1,0 +1,205 @@
+<!-- index.html - Single-page portfolio (no frameworks, no backend) -->
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Ayushi — Software Engineer</title>
+  <link rel="stylesheet" href="style.css" />
+  <meta name="theme-color" content="#0b0b12" />
+</head>
+<body>
+  <!-- Sticky Navbar -->
+  <header class="nav-wrap">
+    <nav class="navbar">
+      <a class="logo" href="#home">Ayushi</a>
+      <button id="nav-toggle" aria-label="toggle menu">☰</button>
+      <ul class="nav-links">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- HOME / HERO -->
+  <main>
+    <section id="home" class="hero">
+      <div class="hero-bg"></div>
+      <div class="hero-content container">
+        <div class="hero-text">
+          <h1 class="name">Hi, I'm <span class="highlight">Ayushi</span></h1>
+          <p class="role"> <span id="typed">Software Engineer</span></p>
+          <p class="lead">I build modern, accessible frontends with delightful micro-interactions.</p>
+          <div class="cta">
+            <a class="btn" href="assets/resume.pdf" download>Download Resume</a>
+            <a class="btn ghost" href="#contact">Contact Me</a>
+          </div>
+        </div>
+
+        <!-- 3D floating shapes -->
+        <div class="floating-shapes" aria-hidden="true">
+          <div class="shape s1"></div>
+          <div class="shape s2"></div>
+          <div class="shape s3"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section about">
+      <div class="container about-grid">
+        <div class="photo-wrap">
+          <img src="assets/photo.jpg" alt="Ayushi photo" class="photo" />
+        </div>
+        <div class="about-text">
+          <h2>About Me</h2>
+          <p>Software Engineer passionate about crafting accessible user experiences. I love clean UI, subtle animations, and problem-solving.</p>
+          <p>Tools: HTML, CSS, JavaScript, Git, VS Code.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="section skills">
+      <div class="container">
+        <h2>Skills</h2>
+        <div class="skills-grid">
+          <!-- Skill card example, more can be duplicated -->
+          <div class="skill-card" data-skill="HTML/CSS">
+            <div class="skill-inner">
+              <h3>HTML &amp; CSS</h3>
+              <p>Semantic markup, responsive layouts, flexbox & grid.</p>
+            </div>
+          </div>
+
+          <div class="skill-card" data-skill="JavaScript">
+            <div class="skill-inner">
+              <h3>JavaScript</h3>
+              <p>Vanilla JS, DOM, ES6+, animations & UX logic.</p>
+            </div>
+          </div>
+
+          <div class="skill-card" data-skill="Performance">
+            <div class="skill-inner">
+              <h3>Performance</h3>
+              <p>Optimization, critical rendering, lazy-loading.</p>
+            </div>
+          </div>
+
+          <div class="skill-card" data-skill="Design">
+            <div class="skill-inner">
+              <h3>Design</h3>
+              <p>Visual hierarchy, color systems, micro-interactions.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section projects">
+      <div class="container">
+        <h2>Projects</h2>
+        <div class="projects-grid">
+          <!-- Project Card (repeat 4-6 times) -->
+          <article class="project-card">
+            <div class="project-media" style="background-image:url('assets/project1.jpg')"></div>
+            <div class="project-info">
+              <h3>Project One</h3>
+              <p class="stack">HTML • CSS • JavaScript</p>
+              <div class="project-links">
+                <a href="#" target="_blank" rel="noopener">Live</a>
+                <a href="#" target="_blank" rel="noopener">GitHub</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-media" style="background-image:url('assets/project2.jpg')"></div>
+            <div class="project-info">
+              <h3>Project Two</h3>
+              <p class="stack">Responsive UI • Animations</p>
+              <div class="project-links">
+                <a href="#" target="_blank" rel="noopener">Live</a>
+                <a href="#" target="_blank" rel="noopener">GitHub</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-media" style="background-image:url('assets/project3.jpg')"></div>
+            <div class="project-info">
+              <h3>Project Three</h3>
+              <p class="stack">Design System</p>
+              <div class="project-links">
+                <a href="#" target="_blank" rel="noopener">Live</a>
+                <a href="#" target="_blank" rel="noopener">GitHub</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-media" style="background-image:url('assets/project4.jpg')"></div>
+            <div class="project-info">
+              <h3>Project Four</h3>
+              <p class="stack">Interactive Micro-interactions</p>
+              <div class="project-links">
+                <a href="#" target="_blank" rel="noopener">Live</a>
+                <a href="#" target="_blank" rel="noopener">GitHub</a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section contact">
+      <div class="container contact-grid">
+        <div class="contact-form-wrap">
+          <h2>Contact</h2>
+          <form id="contact-form" novalidate>
+            <label>
+              <span>Name</span>
+              <input type="text" name="name" id="name" required minlength="2" />
+            </label>
+            <label>
+              <span>Email</span>
+              <input type="email" name="email" id="email" required />
+            </label>
+            <label>
+              <span>Message</span>
+              <textarea name="message" id="message" rows="5" required></textarea>
+            </label>
+            <button type="submit" class="btn">Send Message</button>
+            <p id="form-msg" class="form-msg" aria-live="polite"></p>
+          </form>
+        </div>
+        <aside class="contact-meta">
+          <h3>Find me on</h3>
+          <div class="socials">
+            <a href="#" aria-label="Instagram">IG</a>
+            <a href="#" aria-label="LinkedIn">IN</a>
+            <a href="#" aria-label="GitHub">GH</a>
+            <a href="#" aria-label="YouTube">YT</a>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <p>© <span id="year"></span> Ayushi — Built with ❤️</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
