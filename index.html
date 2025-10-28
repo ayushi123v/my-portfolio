@@ -158,38 +158,61 @@
     </section>
 
     <!-- CONTACT -->
-    <section id="contact" class="section contact">
-      <div class="container contact-grid">
-        <div class="contact-form-wrap">
-          <h2>Contact</h2>
-          <form id="contact-form" novalidate>
-            <label>
-              <span>Name</span>
-              <input type="text" name="name" id="name" required minlength="2" />
-            </label>
-            <label>
-              <span>Email</span>
-              <input type="email" name="email" id="email" required />
-            </label>
-            <label>
-              <span>Message</span>
-              <textarea name="message" id="message" rows="5" required></textarea>
-            </label>
-            <button type="submit" class="btn">Send Message</button>
-            <p id="form-msg" class="form-msg" aria-live="polite"></p>
-          </form>
+<section id="contact" class="section contact">
+  <div class="container contact-grid">
+    
+    <!-- Contact Form -->
+    <div class="contact-form-wrap">
+      <h2>Contact Me</h2>
+      <form id="contact-form" novalidate>
+        
+        <div class="form-row">
+          <label>
+            <span>First Name</span>
+            <input type="text" name="first-name" id="first-name" required minlength="2" />
+          </label>
+          <label>
+            <span>Last Name</span>
+            <input type="text" name="last-name" id="last-name" required minlength="2" />
+          </label>
         </div>
-        <aside class="contact-meta">
-          <h3>Find me on</h3>
-          <div class="socials">
-            <a href="#" aria-label="Instagram">IG</a>
-            <a href="#" aria-label="LinkedIn">IN</a>
-            <a href="#" aria-label="GitHub">GH</a>
-            <a href="#" aria-label="YouTube">YT</a>
-          </div>
-        </aside>
+
+        <label>
+          <span>Email</span>
+          <input type="email" name="email" id="email" required />
+        </label>
+
+        <label>
+          <span>Message</span>
+          <textarea name="message" id="message" rows="5" required></textarea>
+        </label>
+
+        <button type="submit" class="btn submit-btn">Send Message</button>
+        <p id="form-msg" class="form-msg" aria-live="polite"></p>
+      </form>
+    </div>
+
+    <!-- Contact Info -->
+    <aside class="contact-meta">
+      <h3>Connect with Me</h3>
+      <p class="email">
+        📧 <a href="mailto:ayushi@example.com">ayushi@example.com</a>
+      </p>
+      <div class="socials">
+        <a href="https://www.linkedin.com/in/ayushi" target="_blank" aria-label="LinkedIn">
+          <img src="assets/icons/linkedin.svg" alt="LinkedIn" />
+        </a>
+        <a href="https://github.com/ayushi" target="_blank" aria-label="GitHub">
+          <img src="assets/icons/github.svg" alt="GitHub" />
+        </a>
+        <a href="mailto:ayushi@example.com" target="_blank" aria-label="Gmail">
+          <img src="assets/icons/gmail.svg" alt="Gmail" />
+        </a>
       </div>
-    </section>
+    </aside>
+  </div>
+</section>
+
 
   </main>
 

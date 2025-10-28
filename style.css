@@ -138,3 +138,162 @@ a:focus{box-shadow:0 0 0 3px rgba(123,97,255,0.12);border-radius:6px}
 
 /* subtle focus-visible improvement */
 :focus:not(:focus-visible){outline:none}
+
+/* Base button style */
+.btn {
+  display: inline-block;
+  padding: 0.8rem 1.8rem;
+  font-size: 1rem;
+  font-weight: 600;
+  border-radius: 6px;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+/* Primary button (Download Resume) */
+.btn {
+  background: #6c63ff; /* adjust to your theme color */
+  color: #fff;
+  border: 2px solid #6c63ff;
+}
+
+/* Hover effect for Download Resume */
+.btn:hover {
+  background: transparent;
+  color: #6c63ff;
+  box-shadow: 0 0 10px rgba(108, 99, 255, 0.5);
+  transform: translateY(-2px);
+}
+
+/* Ghost button (Contact Me) */
+.btn.ghost {
+  background: transparent;
+  color: #6c63ff;
+  border: 2px solid #6c63ff;
+}
+
+/* Hover effect for Contact Me */
+.btn.ghost:hover {
+  background: #6c63ff;
+  color: #fff;
+  box-shadow: 0 0 10px rgba(108, 99, 255, 0.5);
+  transform: translateY(-2px);
+}
+/* CONTACT - Dark Neon Theme */
+.section.contact {
+  padding: 6rem 0;
+  background: transparent;
+}
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1fr 360px;
+  gap: 3rem;
+  align-items: start;
+  background: var(--glass-2);
+  border-radius: var(--radius);
+  padding: 2.5rem;
+  border: 1px solid rgba(255,255,255,0.05);
+  backdrop-filter: blur(10px);
+  box-shadow: 0 20px 60px rgba(0,0,0,0.55);
+}
+
+.contact-form-wrap h2 {
+  font-size: 2rem;
+  margin-bottom: 1.5rem;
+  background: var(--accent);
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+#contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.4rem;
+}
+
+.form-row {
+  display: flex;
+  gap: 1rem;
+}
+
+label span {
+  color: var(--muted);
+  margin-bottom: 0.35rem;
+  display: block;
+}
+
+input,
+textarea {
+  background: rgba(255,255,255,0.05);
+  border: 1px solid rgba(255,255,255,0.08);
+  color: #fff;
+  padding: 0.9rem 1rem;
+  border-radius: 10px;
+  font-size: 1rem;
+  transition: border .3s, box-shadow .3s;
+}
+
+input:focus,
+textarea:focus {
+  border-color: var(--neon2);
+  box-shadow: 0 0 12px rgba(123,97,255,0.45);
+}
+
+/* Submit Button */
+.btn.submit-btn {
+  background: var(--accent);
+  color: #fff;
+  border: none;
+  padding: 0.9rem;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 600;
+  text-align: center;
+  transition: transform .25s, box-shadow .25s;
+}
+
+.btn.submit-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 14px 50px rgba(123,97,255,0.3);
+}
+
+/* META */
+.contact-meta h3 {
+  font-size: 1.4rem;
+  margin-bottom: 0.8rem;
+  color: var(--neon1);
+}
+
+.contact-meta .email a {
+  color: var(--muted);
+  text-decoration: none;
+}
+
+.socials {
+  display: flex;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.socials a img {
+  width: 32px;
+  height: 32px;
+  transition: transform .25s, filter .25s;
+  filter: drop-shadow(0 0 8px rgba(255,45,149,0.35));
+}
+
+.socials a:hover img {
+  transform: scale(1.18);
+}
+
+/* Responsive */
+@media (max-width:900px) {
+  .contact-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .form-row {
+    flex-direction: column;
+  }
+}
